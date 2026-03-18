@@ -54,11 +54,11 @@ The alien scientists have three competing prior beliefs about $\theta$ before an
 
 For each prior, write one sentence: is this a scientifically defensible prior for this research question? What assumption does it encode?
 
-*Flat prior: This is fine, since it basically says we dont know anything yet and treat all values between 0 and 1 as equally likely
+**Flat prior:** This is fine, since it basically says we dont know anything yet and treat all values between 0 and 1 as equally likely
 
-Weakly informative prior: Also reasonable, because it reflects the idea that democracies might be a bit mor ecommon, but without being too certain.
+**Weakly informative prior:** Also reasonable, because it reflects the idea that democracies might be a bit mor ecommon, but without being too certain.
 
-Supercertain prior: Not really convincing, since it assumes from the start that the value is exactly 0.5 and leaves no room for doubt or new evidence*
+**Supercertain prior:** Not really convincing, since it assumes from the start that the value is exactly 0.5 and leaves no room for doubt or new evidence
 
 ## The likelihood family
 
@@ -66,7 +66,7 @@ The aliens model each probe landing as a Bernoulli trial: with probability $\the
 
 In your own words: what does the likelihood $P(W, N \mid \theta)$ tell us? Why is it not a probability distribution over $\theta$?
 
-*The likelihood family tells us how plausible it is to observe the data (so W democratic landings out on N) if a specific value of Parameter were true. In other words, it shows which value of Parameter make the observed outcomes more or less likely. 
+*The likelihood $P(W, N \mid \theta)$ tells us how plausible it is to observe the data (so W democratic landings out on N) if a specific value of Parameter were true. In other words, it shows which value of Parameter make the observed outcomes more or less likely. 
 Its not probability distribution over Parameter because it doesnt describe uncertainty about Parameter, it treats Parameter as fixed and instead varies the data. Only after combining it with a prior do we get a proper probability distribution over Parameter*
 
 ## Interpreting the posterior
@@ -78,7 +78,6 @@ A junior scientist summarises the result: *"The 90% credible interval for $\thet
 Is this interpretation correct under the Bayesian framework? Would this interpretation be valid for a frequentist 90% confidence interval? Explain the difference briefly.
 
 *Yes, this interpretation is correct in a Bayesian framework. The credible interval directly reflects uncertainty about the true proportion of democratic land, so it’s valid to say there is a 90% probability that the true proportion lies between 0.42 and 0.71 given the data and the prior.
-
 For a frequentist confidence interval, this interpretation would not be correct. A 90% confidence interval means that if we repeated the same study many times, 90% of those intervals would contain the true proportion, but we cannot say there is a 90% probability that the true proportion lies in this specific interval.*
 
 
@@ -312,5 +311,5 @@ Before submitting, make sure your rendered PDF:
 - [X] Answers all four conceptual questions in Part I
 - [X] Contains six plots from Part II (three sample sizes + three priors)
 - [X] Contains the posterior summary plot with a written interpretation
-- [ ] Was produced by rendering this `.qmd` file (not copy-pasted output)
+- [X] Was produced by rendering this `.qmd` file (not copy-pasted output)
 - [ X] Includes your name in the YAML header above
