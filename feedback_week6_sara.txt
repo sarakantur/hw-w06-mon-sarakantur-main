@@ -1,0 +1,46 @@
+Feedback: Homework Week 6 - Sara Kantue
+========================================
+
+I.1 Parameter of interest
+Really good answer. Clear, well-reasoned, and the point about a large democratic
+country counting more than a bunch of tiny non-democratic ones is exactly right
+and nicely put.
+
+I.2 Choosing a prior
+All three assessments are correct and the writing is natural and precise. The
+supercertain critique is well argued, especially the point about leaving no
+room for new evidence.
+
+I.3 Likelihood
+This is one of the strongest likelihood answers in the group. The first part
+nails the core idea clearly. The second part introduces a small inaccuracy
+though: the likelihood does not treat theta as fixed and vary the data. It is
+the other way around: the data are fixed (we observed W and N) and the
+likelihood varies across different values of theta. That is precisely why it
+is not a distribution over theta: it does not integrate to 1 across all
+possible values of theta.
+
+I.4 Interpreting the posterior
+Excellent. Both the Bayesian and frequentist interpretations are correct and
+clearly expressed. The distinction between a probability statement about the
+specific interval versus a statement about repeated procedures is exactly right.
+
+II.1 Flat prior exploration
+Correct and well written. The description of the posterior shape, the peak at
+0.67, and the relationship to the likelihood under a flat prior are all spot on.
+
+II.2 Effect of sample size
+Really good. Concise and accurate. The key insight about the estimate staying
+the same while uncertainty shrinks is clearly expressed.
+
+II.3 Effect of the prior
+Good observations overall. The supercertain description is correct. One small
+clarification on the weak prior: it does not shift the posterior to the right,
+it gives more weight to the entire region above 0.5, which slightly raises the
+posterior there. The defense of the flat prior is reasonable.
+
+II.4 Posterior summary
+The interpretation is correct in structure but does not include the actual
+numbers from the interval. For the alien scientists to actually use this result,
+they would need to know the specific range, something like "between 35% and 88%"
+rather than just "within this range".
